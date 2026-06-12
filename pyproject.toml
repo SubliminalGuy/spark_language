@@ -1,0 +1,11 @@
+[project]
+name = "spark"
+version = "0.1.0"
+description = "A toy programming language for learning lexing, parsing, and interpretation"
+requires-python = ">=3.10"
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
